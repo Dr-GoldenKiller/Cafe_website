@@ -1,0 +1,35 @@
+/* Spacing for fixed navbar */
+body::before {
+    display: block;
+    content: '';
+    height: 70px; /* slightly larger to accommodate fixed navbar height */
+}
+
+/* Hero section with background image and overlay */
+.hero {
+    position: relative;
+    min-height: 70vh;
+    background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('../img/mihai-moisa-Djtc1T38-GY-unsplash.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Typography polish */
+h1, h2, .fw-bold {
+    letter-spacing: 0.3px;
+}
+
+/* Card polish */
+.card img {
+    object-fit: cover;
+    height: 350px;
+
+}
+.card .card-footer {
+    border-top: 0;
+}
+
+/* Footer spacing */
+footer a:hover {
+    text-decoration: underline;
+}
